@@ -29,15 +29,16 @@
 
 ## Структура проекта
 
+```text
 sales-forecast-ensemble/
 ├── .gitignore
 ├── requirements.txt
 ├── README.md
 ├── data/
-│	└── sample_data.csv
+│   └── sample_data.csv
 ├── src/
-│ 	└── forecast_pipeline.py
-├── notebooks/
+│   └── forecast_pipeline.py
+└── notebooks/
     └── forecast_pipeline.ipynb
 
 
